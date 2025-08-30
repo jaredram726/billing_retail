@@ -1,0 +1,8 @@
+/home/jaredr/Documents/workspace-spring-tool-suite-4-4.27.0.RELEASE/billingsoftware/src/main/java/com/billing_retail/BillingsoftwareApplication.java
+/home/jaredr/Documents/workspace-spring-tool-suite-4-4.27.0.RELEASE/billingsoftware/src/main/java/com/billing_retail/controller/CategoryController.java
+/home/jaredr/Documents/workspace-spring-tool-suite-4-4.27.0.RELEASE/billingsoftware/src/main/java/com/billing_retail/entity/CategoryEntity.java
+/home/jaredr/Documents/workspace-spring-tool-suite-4-4.27.0.RELEASE/billingsoftware/src/main/java/com/billing_retail/io/CategoryRequest.java
+/home/jaredr/Documents/workspace-spring-tool-suite-4-4.27.0.RELEASE/billingsoftware/src/main/java/com/billing_retail/io/CategoryResponse.java
+/home/jaredr/Documents/workspace-spring-tool-suite-4-4.27.0.RELEASE/billingsoftware/src/main/java/com/billing_retail/repository/CategoryRepository.java
+/home/jaredr/Documents/workspace-spring-tool-suite-4-4.27.0.RELEASE/billingsoftware/src/main/java/com/billing_retail/service/CategoryService.java
+/home/jaredr/Documents/workspace-spring-tool-suite-4-4.27.0.RELEASE/billingsoftware/src/main/java/com/billing_retail/service/impl/CategoryServiceImpl.java
